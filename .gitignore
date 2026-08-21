@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# data/ is generated output (fleet state, triage results, reports, dashboard),
+# not source -- regenerate with advance_day.py / graph.py / generate_dashboard.py
+data/*.csv
+data/*.json
+data/*.md
+data/*.html
